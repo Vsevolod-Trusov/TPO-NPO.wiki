@@ -23,7 +23,7 @@ Actual Result: range of tire
 Expected Result: "Подходящих результатов не найдено."
 
 ![image](https://user-images.githubusercontent.com/90185312/194106947-bb7318d0-e5f6-4798-b80e-43c267c113ce.png)
-
+***
 # Test Case №2
 ***
 Preamble
@@ -41,4 +41,25 @@ Actual Result: collection of tire
 Expected Result: collection of tire
 
 ![image](https://user-images.githubusercontent.com/90185312/194108221-b02d46bc-241c-402b-958d-afbc7195e467.png)
+
+***
+# Test Case №3
+***
+Preamble
+1. Check whether search by company.
+
+ ![image](https://user-images.githubusercontent.com/90185312/194108531-4a81c9e2-db56-48cc-95ec-38df5312fe62.png)
+
+Steps to reproduce:
+1. Choose one of the manufacturers(Formula)
+
+![image](https://user-images.githubusercontent.com/90185312/194109082-b9a86b52-d653-4e5e-8e3f-7fcb7de546de.png)
+
+Actual Result: collection of tire
+
+Expected Result: collection of tire
+
+![image](https://user-images.githubusercontent.com/90185312/194109196-732f6625-b87a-40b3-a334-f75fab494ea1.png)
+
+
 
