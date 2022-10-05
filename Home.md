@@ -27,7 +27,7 @@ Expected Result: item in cart
 # Test Case №2
 ***
 Preamble
-1. Oredring
+1. Ordering
  
 Steps to reproduce:
 1. Fill in next fields: Name, Phone, eMail
