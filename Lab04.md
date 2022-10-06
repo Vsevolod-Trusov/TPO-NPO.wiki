@@ -129,5 +129,28 @@ Expected Result: elements are aligned by their names
 
 ![image](https://user-images.githubusercontent.com/90185312/194218208-737d5ff1-d67c-476f-8214-07283fae5694.png)
 
+***
+# Test Case №7
+***
+Preamble
+1. Check the sorting button by name
+
+![image](https://user-images.githubusercontent.com/90185312/194217781-d54e4d6d-2944-4334-b56c-5087c0fa4a02.png)
+
+Steps to reproduce:
+1. Get collection of tires
+
+![image](https://user-images.githubusercontent.com/90185312/194217936-9647e9b8-b610-4165-9a2f-2f54b57a8e59.png)
+
+2. Click a button "По названию"
+
+![image](https://user-images.githubusercontent.com/90185312/194218145-ebccd636-4d98-40ca-956c-34578b98afc2.png)
+
+
+Actual Result: elements are aligned by their names
+
+Expected Result: elements are aligned by their names
+
+![image](https://user-images.githubusercontent.com/90185312/194218208-737d5ff1-d67c-476f-8214-07283fae5694.png)
 
 
