@@ -2,7 +2,7 @@
 # Test Case №1
 ***
 Preamble
-1. Check whether search of car tires by parameters.
+1. Check search of car tires by parameters.
  
 Steps to reproduce:
 1. Fill in next fields: Width, Profile, Diameter, Season, Producer, Car type
@@ -25,7 +25,7 @@ Expected Result: "Подходящих результатов не найден�
 # Test Case №2
 ***
 Preamble
-1. Check whether search of car tires by model.
+1. Check search of car tires by model.
  
 Steps to reproduce:
 1. Fill in next fields: Mark, Model, Year, Modification
@@ -44,7 +44,7 @@ Expected Result: collection of tire
 # Test Case №3
 ***
 Preamble
-1. Check whether search of car tires by company.
+1. Check search of car tires by company.
 
  ![image](https://user-images.githubusercontent.com/90185312/194108531-4a81c9e2-db56-48cc-95ec-38df5312fe62.png)
 
@@ -63,7 +63,7 @@ Expected Result: collection of tire
 # Test Case №4
 ***
 Preamble
-1. Check whether search of truck tires
+1. Check search of truck tires
 
 ![image](https://user-images.githubusercontent.com/90185312/194215535-17db3c56-82ea-4521-aabc-4bc6f9b7ac1d.png)
 
@@ -86,7 +86,7 @@ Expected Result: collection of tire
 # Test Case №5
 ***
 Preamble
-1. Check whether search of agricultural technology
+1. Check search of agricultural technology
 
 ![image](https://user-images.githubusercontent.com/90185312/194217123-d2b19a47-bafb-4829-ad5c-8a48659491e8.png)
 
@@ -179,7 +179,7 @@ Expected Result: elements are aligned by date
 # Test Case №9
 ***
 Preamble
-1. Check whether search of battaries by parameters.
+1. Check search of battaries by parameters.
  
 Steps to reproduce:
 1. Fill in next fields: Manufacturer, Car type, Capacity, Polarity
@@ -198,4 +198,22 @@ Actual Result: range of battaries
 Expected Result: range of battaries
 
 ![image](https://user-images.githubusercontent.com/90185312/194381520-eaf26b0a-e55f-4f63-b5e6-b5248ae61003.png)
+
+***
+# Test Case №10
+***
+Preamble
+1. Check search of battaries by manufacturer.
+ 
+Steps to reproduce:
+1. Choose manufacturer
+
+![image](https://user-images.githubusercontent.com/90185312/194382190-8e0b4ef5-c1fa-4ab5-a28a-9255e789a9c8.png)
+
+Actual Result: range of battaries
+
+Expected Result: range of battaries
+
+![image](https://user-images.githubusercontent.com/90185312/194382407-cdc38258-f931-4eef-b34f-08c273276d53.png)
+
 
