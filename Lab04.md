@@ -133,24 +133,23 @@ Expected Result: elements are aligned by their names
 # Test Case №7
 ***
 Preamble
-1. Check the sorting button by name
+1. Check the sorting button by price
 
-![image](https://user-images.githubusercontent.com/90185312/194217781-d54e4d6d-2944-4334-b56c-5087c0fa4a02.png)
+![image](https://user-images.githubusercontent.com/90185312/194377677-2ee6e8fd-fb0a-4857-9af4-6af0de8dfd90.png)
 
 Steps to reproduce:
 1. Get collection of tires
 
-![image](https://user-images.githubusercontent.com/90185312/194217936-9647e9b8-b610-4165-9a2f-2f54b57a8e59.png)
+![image](https://user-images.githubusercontent.com/90185312/194377840-ce9e9e96-39dd-4069-931f-4a3ee052a1b3.png)
 
-2. Click a button "По названию"
+2. Click a button "По цене"
 
-![image](https://user-images.githubusercontent.com/90185312/194218145-ebccd636-4d98-40ca-956c-34578b98afc2.png)
+![image](https://user-images.githubusercontent.com/90185312/194377930-17b35ce2-81bc-4795-9bf9-269ec726ebff.png)
 
+Actual Result: elements are aligned by price
 
-Actual Result: elements are aligned by their names
+Expected Result: elements are aligned by price
 
-Expected Result: elements are aligned by their names
-
-![image](https://user-images.githubusercontent.com/90185312/194218208-737d5ff1-d67c-476f-8214-07283fae5694.png)
+![image](https://user-images.githubusercontent.com/90185312/194378145-cb98099b-1d21-413e-b83f-6b3beff4e39d.png)
 
 
