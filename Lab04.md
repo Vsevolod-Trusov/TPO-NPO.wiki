@@ -175,4 +175,27 @@ Expected Result: elements are aligned by date
 
 ![image](https://user-images.githubusercontent.com/90185312/194379127-16ea684b-b339-4d21-93bb-9038603fd57f.png)
 
+***
+# Test Case №9
+***
+Preamble
+1. Check whether search of battaries by parameters.
+ 
+Steps to reproduce:
+1. Fill in next fields: Manufacturer, Car type, Capacity, Polarity
+
+![image](https://user-images.githubusercontent.com/90185312/194380979-098b13f1-870f-4798-bae3-cdd625b8917b.png)
+
+2. Select checkbox "Шипованные шины" and "Run-flat" 
+
+3. Press button "Подобрать"
+
+![image](https://user-images.githubusercontent.com/90185312/194105059-845d428f-c3a7-4a3a-81f5-9a166e6095bc.png)
+
+
+Actual Result: range of battaries
+
+Expected Result: range of battaries
+
+![image](https://user-images.githubusercontent.com/90185312/194381520-eaf26b0a-e55f-4f63-b5e6-b5248ae61003.png)
 
