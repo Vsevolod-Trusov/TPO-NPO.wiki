@@ -2,7 +2,7 @@
 # Test Case №1
 ***
 Preamble
-1. Check whether search by parameters.
+1. Check whether search of car tires by parameters.
  
 Steps to reproduce:
 1. Fill in next fields: Width, Profile, Diameter, Season, Producer, Car type
@@ -25,7 +25,7 @@ Expected Result: "Подходящих результатов не найден�
 # Test Case №2
 ***
 Preamble
-1. Check whether search by model.
+1. Check whether search of car tires by model.
  
 Steps to reproduce:
 1. Fill in next fields: Mark, Model, Year, Modification
@@ -44,7 +44,7 @@ Expected Result: collection of tire
 # Test Case №3
 ***
 Preamble
-1. Check whether search by company.
+1. Check whether search of car tires by company.
 
  ![image](https://user-images.githubusercontent.com/90185312/194108531-4a81c9e2-db56-48cc-95ec-38df5312fe62.png)
 
@@ -58,6 +58,52 @@ Actual Result: collection of tire
 Expected Result: collection of tire
 
 ![image](https://user-images.githubusercontent.com/90185312/194109196-732f6625-b87a-40b3-a334-f75fab494ea1.png)
+
+***
+# Test Case №4
+***
+Preamble
+1. Check whether search of truck tires
+
+![image](https://user-images.githubusercontent.com/90185312/194215535-17db3c56-82ea-4521-aabc-4bc6f9b7ac1d.png)
+
+Steps to reproduce:
+1. Fill in next fields: "Form factor", "Shaft", "Manufacturer"
+
+![image](https://user-images.githubusercontent.com/90185312/194216774-d96366d0-e2cf-408f-b37d-26dc84e56327.png)
+
+2. Press on button "Подобрать"
+
+![image](https://user-images.githubusercontent.com/90185312/194216656-8e541d72-df43-4600-91d9-0a8d61e019c5.png)
+
+Actual Result: collection of tire
+
+Expected Result: collection of tire
+
+![image](https://user-images.githubusercontent.com/90185312/194216834-4c88b98e-caa3-41a5-9d14-62333436bde5.png)
+
+***
+# Test Case №5
+***
+Preamble
+1. Check whether search of agricultural technology
+
+![image](https://user-images.githubusercontent.com/90185312/194217123-d2b19a47-bafb-4829-ad5c-8a48659491e8.png)
+
+Steps to reproduce:
+1. Fill in next fields: "Form factor", "Manufacturer"
+
+![image](https://user-images.githubusercontent.com/90185312/194217215-a341f241-0f36-4b64-ae20-d4e6abe335e1.png)
+
+2. Press on button "Подобрать"
+
+![image](https://user-images.githubusercontent.com/90185312/194216656-8e541d72-df43-4600-91d9-0a8d61e019c5.png)
+
+Actual Result: collection of tire
+
+Expected Result: one variant
+
+![image](https://user-images.githubusercontent.com/90185312/194217274-f4e5adc6-0508-4338-b949-0ab2a551a46e.png)
 
 
 
