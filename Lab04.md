@@ -152,4 +152,27 @@ Expected Result: elements are aligned by price
 
 ![image](https://user-images.githubusercontent.com/90185312/194378145-cb98099b-1d21-413e-b83f-6b3beff4e39d.png)
 
+***
+# Test Case №8
+***
+Preamble
+1. Check the sorting button by date
+
+![image](https://user-images.githubusercontent.com/90185312/194378741-83324f2a-e779-4067-9926-7b32fe7a1b33.png)
+
+Steps to reproduce:
+1. Get collection of tires
+
+![image](https://user-images.githubusercontent.com/90185312/194378856-60c03adf-3a3a-4ffa-bd4f-a98a790bb3d0.png)
+
+2. Click a button "По дате"
+
+![image](https://user-images.githubusercontent.com/90185312/194379037-dc56d307-7d79-4fed-875b-825227c043ee.png)
+
+Actual Result: elements are aligned by date
+
+Expected Result: elements are aligned by date
+
+![image](https://user-images.githubusercontent.com/90185312/194379127-16ea684b-b339-4d21-93bb-9038603fd57f.png)
+
 
