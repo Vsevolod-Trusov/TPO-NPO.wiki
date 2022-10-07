@@ -238,7 +238,7 @@ href="file:///C:/Users/seva2/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/seva2/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <style>
-<!--table
+table
 	{mso-displayed-decimal-separator:"\,";
 	mso-displayed-thousand-separator:" ";}
 @page
@@ -274,7 +274,7 @@ td
 	mso-rotate:0;}
 .xl63
 	{mso-number-format:"dd\/mmm";}
--->
+
 </style>
 </head>
 
