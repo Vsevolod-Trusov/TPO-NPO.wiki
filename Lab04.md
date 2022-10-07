@@ -216,4 +216,91 @@ Expected Result: range of battaries
 
 ![image](https://user-images.githubusercontent.com/90185312/194382407-cdc38258-f931-4eef-b34f-08c273276d53.png)
 
+***
+# Test Case №11
+***
+Preamble
+1. Check search of car tires by brand.
+ 
+Steps to reproduce:
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/seva2/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/seva2/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:" ";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:204;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{mso-number-format:"dd\/mmm";}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Brand | Model | Year | Modification | Expected | Actual
+-- | -- | -- | -- | -- | --
+Acura | CL | 1998 | 2.3 i | collection of tires | collection of tires
+Buick | Terraza | 2006 | 3.9 v6 | collection of tires | collection of tires
+AstonMartin | DB7 Cabrio | 1999 | 5.9(420) | collection of tires | empty
+Chery | Bonus | 2008 | 1.5(400) | collection of tires | collection of tires
+Chevrolet | Camaro V | 2010 | 6.2(420) | collection of tires | collection of tires
+
+
+
+</body>
+
+</html>
+
+
+Actual Result: range of battaries
+
+Expected Result: range of battaries
+
+![image](https://user-images.githubusercontent.com/90185312/194382407-cdc38258-f931-4eef-b34f-08c273276d53.png)
+
 
