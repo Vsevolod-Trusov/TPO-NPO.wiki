@@ -223,6 +223,8 @@ Preamble
 1. Check search of car tires by brand.
  
 Steps to reproduce:
+1. Fill in next fields: "Brand", "Model", "Year", "Modification"
+2. Choose kit
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -257,12 +259,3 @@ Chevrolet | Camaro V | 2010 | 6.2(420) | collection of tires | collection of tir
 </body>
 
 </html>
-
-
-Actual Result: range of battaries
-
-Expected Result: range of battaries
-
-![image](https://user-images.githubusercontent.com/90185312/194382407-cdc38258-f931-4eef-b34f-08c273276d53.png)
-
-
